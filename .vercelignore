@@ -1,0 +1,5 @@
+local-photos/
+*.jpg
+*.zip
+dist/
+node_modules/
